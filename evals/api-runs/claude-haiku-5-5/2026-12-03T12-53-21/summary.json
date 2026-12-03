@@ -1,0 +1,175 @@
+{
+  "model": "claude-haiku-5-5",
+  "results": [
+    {
+      "suite": "fresh-v1",
+      "spec": "a",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 2,
+      "checks": [
+        {
+          "name": "Raises the save-failure gap",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 16495,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 874,
+        "outputTokens": 3203,
+        "cacheWriteTokens": 2183,
+        "cacheReadTokens": 0,
+        "costUsd": 0.0019617750000000002
+      },
+      "file": "fresh-v1-a.md"
+    },
+    {
+      "suite": "fresh-v1",
+      "spec": "b",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Raises which order to restore when a replaced save fails",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": false
+        }
+      ],
+      "durationMs": 20259,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 966,
+        "outputTokens": 4071,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0021539299999999996
+      },
+      "file": "fresh-v1-b.md"
+    },
+    {
+      "suite": "fresh-v1",
+      "spec": "c",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Raises the planted conflict (release vs. Done)",
+          "pass": true
+        },
+        {
+          "name": "At most 3 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 19672,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1016,
+        "outputTokens": 4134,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0021904299999999997
+      },
+      "file": "fresh-v1-c.md"
+    },
+    {
+      "suite": "fresh-v2",
+      "spec": "a",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Raises the save-failure gap",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": false
+        }
+      ],
+      "durationMs": 16324,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 905,
+        "outputTokens": 3311,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.00176783
+      },
+      "file": "fresh-v2-a.md"
+    },
+    {
+      "suite": "fresh-v2",
+      "spec": "b",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Raises the multi-device overwrite",
+          "pass": false
+        },
+        {
+          "name": "At most 3 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 17591,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1013,
+        "outputTokens": 3605,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0019256299999999998
+      },
+      "file": "fresh-v2-b.md"
+    },
+    {
+      "suite": "fresh-v2",
+      "spec": "c",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Raises the planted conflict (release vs. Done)",
+          "pass": true
+        },
+        {
+          "name": "At most 3 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 31744,
+      "attempts": 2,
+      "usage": {
+        "inputTokens": 2126,
+        "outputTokens": 6540,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 4366,
+        "costUsd": 0.00352626
+      },
+      "file": "fresh-v2-c.md"
+    }
+  ],
+  "total": {
+    "cost": 0.013525854999999998,
+    "inTok": 6900,
+    "outTok": 24864,
+    "cw": 2183,
+    "cr": 13098,
+    "ms": 122085
+  }
+}

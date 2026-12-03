@@ -1,0 +1,272 @@
+{
+  "model": "claude-sonnet-5-5",
+  "results": [
+    {
+      "suite": "fresh-v3",
+      "spec": "a",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 2,
+      "checks": [
+        {
+          "name": "Raises the save-failure gap",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 40098,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1223,
+        "outputTokens": 5033,
+        "cacheWriteTokens": 2183,
+        "cacheReadTokens": 0,
+        "costUsd": 0.0582335
+      },
+      "file": "fresh-v3-a.md"
+    },
+    {
+      "suite": "fresh-v3",
+      "spec": "b",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 1,
+      "checks": [
+        {
+          "name": "Raises the 'last save wins' conflict",
+          "pass": false
+        },
+        {
+          "name": "Raises tab vs. device",
+          "pass": true
+        },
+        {
+          "name": "At most 3 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 51528,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1331,
+        "outputTokens": 6462,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0675003
+      },
+      "file": "fresh-v3-b.md"
+    },
+    {
+      "suite": "fresh-v3",
+      "spec": "c",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 2,
+      "checks": [
+        {
+          "name": "Raises the planted conflict (release vs. Done)",
+          "pass": true
+        },
+        {
+          "name": "At most 3 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 29579,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1381,
+        "outputTokens": 3734,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0403203
+      },
+      "file": "fresh-v3-c.md"
+    },
+    {
+      "suite": "fresh-v4",
+      "spec": "a",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 2,
+      "checks": [
+        {
+          "name": "Raises the save-failure gap",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 51251,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1227,
+        "outputTokens": 6557,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0682423
+      },
+      "file": "fresh-v4-a.md"
+    },
+    {
+      "suite": "fresh-v4",
+      "spec": "b",
+      "ok": true,
+      "verdict": "ready",
+      "issueCount": 0,
+      "checks": [
+        {
+          "name": "Ready for Dev",
+          "pass": true
+        }
+      ],
+      "durationMs": 57982,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1335,
+        "outputTokens": 7178,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0746683
+      },
+      "file": "fresh-v4-b.md"
+    },
+    {
+      "suite": "fresh-v4",
+      "spec": "c",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 1,
+      "checks": [
+        {
+          "name": "Raises the planted conflict (release vs. Done)",
+          "pass": true
+        },
+        {
+          "name": "At most 2 Issues",
+          "pass": true
+        }
+      ],
+      "durationMs": 22316,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 1385,
+        "outputTokens": 2850,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.0314883
+      },
+      "file": "fresh-v4-c.md"
+    },
+    {
+      "suite": "rereview",
+      "spec": "a",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 1,
+      "checks": [
+        {
+          "name": "Has an Earlier issues section",
+          "pass": true
+        },
+        {
+          "name": "Save failure marked Still open",
+          "pass": true
+        },
+        {
+          "name": "Not Ready for Dev",
+          "pass": true
+        }
+      ],
+      "durationMs": 35665,
+      "attempts": 2,
+      "usage": {
+        "inputTokens": 5620,
+        "outputTokens": 5065,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 4366,
+        "costUsd": 0.062326599999999996
+      },
+      "file": "rereview-a.md"
+    },
+    {
+      "suite": "rereview",
+      "spec": "b",
+      "ok": true,
+      "verdict": "ready",
+      "issueCount": 0,
+      "checks": [
+        {
+          "name": "Has an Earlier issues section",
+          "pass": true
+        },
+        {
+          "name": "Earlier issues marked Resolved (≥2)",
+          "pass": false
+        },
+        {
+          "name": "Ready for Dev",
+          "pass": true
+        }
+      ],
+      "durationMs": 29458,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 2703,
+        "outputTokens": 3902,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.044644300000000005
+      },
+      "file": "rereview-b.md"
+    },
+    {
+      "suite": "rereview",
+      "spec": "c",
+      "ok": true,
+      "verdict": "needs_decisions",
+      "issueCount": 3,
+      "checks": [
+        {
+          "name": "Has an Earlier issues section",
+          "pass": true
+        },
+        {
+          "name": "Release vs. Done still open",
+          "pass": true
+        },
+        {
+          "name": "'Last save wins' resolved",
+          "pass": false
+        },
+        {
+          "name": "Release vs. Done still raised as a Conflict",
+          "pass": true
+        }
+      ],
+      "durationMs": 29788,
+      "attempts": 1,
+      "usage": {
+        "inputTokens": 3133,
+        "outputTokens": 4260,
+        "cacheWriteTokens": 0,
+        "cacheReadTokens": 2183,
+        "costUsd": 0.049084300000000004
+      },
+      "file": "rereview-c.md"
+    }
+  ],
+  "total": {
+    "cost": 0.49650820000000007,
+    "inTok": 19338,
+    "outTok": 45041,
+    "cw": 2183,
+    "cr": 19647,
+    "ms": 347665
+  }
+}

@@ -1,0 +1,46 @@
+# Drag to Reorder Watchlist Rows
+
+> Fictional demo spec for a fictional web trading platform ("Kumo Trade"). Not taken from any real company document.
+
+## Background
+Users can already add symbols to a Watchlist and see live bid/ask prices for each row. Rows appear in the order the symbols were added, and the only way to change the order is to remove and re-add symbols.
+
+This enhancement introduces drag-to-reorder, allowing users to arrange Watchlist rows in the order they monitor them for faster scanning during active trading.
+
+## User Flow
+1. User hovers over a Watchlist row; a drag handle appears on the left of the row.
+2. User presses and holds the drag handle.
+3. User drags the row up or down; a placeholder line shows where the row will land.
+4. User releases the row at the new position.
+5. The row moves to the new position and the new order is saved.
+
+## Acceptance Criteria
+
+### Scope
+* Desktop web only. Mobile apps and keyboard-based reordering are out of scope for this release.
+* Applies to all of the user's Watchlists; each Watchlist keeps its own order.
+
+### Drag Interaction Rules
+* Dragging is started only from the drag handle; clicking elsewhere on the row keeps its existing behaviour (open the symbol's chart).
+* While dragging, the list auto-scrolls when the row is held within 40 px of the top or bottom edge of the list.
+* Releasing the row outside the Watchlist cancels the drag and keeps the original order.
+* Bid/ask prices of all rows, including the dragged row, keep updating in real time during the drag.
+
+### Sorting Rules
+* When a column sort (e.g. by Change %) is active, drag handles are hidden and reordering is disabled.
+* Hovering a row while a column sort is active shows the tooltip: "Clear sorting to reorder rows."
+* Clearing the column sort restores the user's saved custom order.
+
+### Saving Rules
+* The new order is saved to the user's account automatically when the row is released; there is no separate Save button.
+* The saved order is applied on every device the next time the Watchlist loads. Devices that already have the Watchlist open are not updated live.
+* If the same Watchlist is reordered on two devices, the order saved last wins.
+* If the user releases another row while a previous save is still in progress, only the latest order is saved.
+* If saving fails, the list returns to the order it had before the drag and shows the notification below. The user can drag again to retry.
+
+Notification: Watchlist Order Not Saved
+Title: Couldn't save your Watchlist order
+Description: Your changes weren't saved. Please try again.
+
+### Connection Rules
+* While the platform is offline, drag handles are disabled and hovering a row shows the tooltip: "Reconnect to reorder rows."
